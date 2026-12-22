@@ -11,7 +11,7 @@ Owners get honest records without buying a single machine.
 **[Live pilot: clockwell-rose.vercel.app](https://clockwell-rose.vercel.app)** · Built for Startups and Small scale companies  · Works on any phone, 
 **Maintenance in progress**
 
-`Status: pilot · Phases 1 to 4 complete · Taking on pilot companies`
+`Status: Last Stage of Testing · Phases 1 to 4 complete · Taking on pilot companies soon`
 
 </div>
 
