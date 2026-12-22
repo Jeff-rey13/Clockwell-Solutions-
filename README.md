@@ -8,10 +8,9 @@ Staff clock in with a selfie and their location in under ten seconds.
 HR sees who is in, approves requests and fixes mistakes from a phone.
 Owners get honest records without buying a single machine.
 
-**[Live pilot: clockwell-rose.vercel.app](https://clockwell-rose.vercel.app)**(Under maintenance) · Built for Startups and Small scale companies  · Works on any phone, 
+**[App: clockwell-rose.vercel.app](https://clockwell-rose.vercel.app)** (last stage of testing)
 
-
-`Status: Last Stage of Testing · Phases 1 to 4 complete · Taking on pilot companies soon`
+`Status: Last Stage of Testing · Taking on pilot companies soon`
 
 </div>
 
@@ -94,14 +93,13 @@ Big HR suites fix this, but they are priced, sized and configured for big compan
 
 ## Try it
 
-**Live pilot:** [https://clockwell-rose.vercel.app](https://clockwell-rose.vercel.app)
+**App (last stage of testing):**
 
 Each company signs in at its own address, for example `clockwell-rose.vercel.app/login/?company=yourcompany`.
 Accounts are created by each company's HR, so the live app needs an invite. **Want a demo or a pilot
 for your company?** See [Work with us](#work-with-us) below and we will set one up the same day.
 
-> Pilot note: the live app may occasionally be under short maintenance while we release updates.
-
+> Note: Clockwell is in its last stage of testing, so the app may occasionally be under short maintenance while updates are released.
 ## Work with us
 
 We are looking for **pilot companies**, **resellers** and **partners**, and we welcome offers.
