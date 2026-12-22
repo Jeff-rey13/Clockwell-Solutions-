@@ -23,9 +23,7 @@ Owners get honest records without buying a single machine.
   <img src="docs/images/login.png" alt="Company sign-in screen" width="260" />
 </p>
 
-> **This is a pilot.** The live app is running with our first companies. While we roll out
-> improvements it may sometimes show a short **"Maintenance in progress"** notice. Nothing is lost:
-> clock-ins made during maintenance are kept safely on the phone and sent automatically when it ends.
+
 
 ---
 
